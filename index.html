@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 목일중학교 동창회 RSVP</title>
+<meta name="description" content="2015년도 목일중학교 졸업생 동창회 RSVP · 2027년 1월 30일 (토)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="목일중학교 동창회">
+<meta property="og:title" content="[2027] 2015년도 목일중학교 졸업생 동창회 RSVP">
+<meta property="og:description" content="일정 2027년 1월 30일 (토) · 장소 추후 안내 예정 · 신청 기한 ~12/20 (일)">
+<meta property="og:url" content="https://missingpodo1-code.github.io/2027-reunion-mokil/">
+<meta property="og:image" content="https://missingpodo1-code.github.io/2027-reunion-mokil/thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://missingpodo1-code.github.io/2027-reunion-mokil/thumbnail.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ivory:#FAF9F6; --white:#fff; --ink:#2b2a28; --sub:#6b6a66; --line:#e6e2d9; --gold:#b8a074;
+  --blue:#3182F6; --blue-soft:#EAF3FF; --blue-deep:#1b64da; --red:#f04452; --r:14px;
+  --serif:'Times New Roman','Playfair Display','Noto Serif KR','Gowun Batang',serif;
+  --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:#efede7;font-family:var(--sans);color:var(--ink);line-height:1.6;min-height:100vh;display:flex;justify-content:center}
+.card{width:100%;max-width:480px;min-height:100vh;background:var(--ivory);position:relative;display:flex;flex-direction:column;
+  box-shadow:0 0 0 1px var(--line),0 20px 60px rgba(60,50,30,.08)}
+@media(min-width:520px){body{padding:28px 0}.card{min-height:calc(100vh - 56px);border-radius:6px}}
+.frame{margin:14px;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:4px;flex:1;display:flex;flex-direction:column;background:var(--white);border-radius:2px}
+.inner{padding:30px 24px 24px;flex:1}
+
+/* progress */
+.progress{height:3px;background:var(--line);margin:0;position:relative;overflow:hidden;border-radius:3px}
+.progress i{position:absolute;left:0;top:0;bottom:0;background:var(--blue);width:0;transition:width .5s ease;border-radius:3px}
+.pnum{font-family:var(--serif);font-size:12px;letter-spacing:.18em;color:var(--sub);text-align:right;margin:10px 2px 18px}
+.progwrap{padding:22px 24px 0}
+
+/* pages */
+.page{display:none;animation:fade .5s ease}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* header */
+.eyebrow{font-family:var(--serif);font-style:italic;letter-spacing:.3em;font-size:12px;color:var(--gold);text-align:center;text-transform:uppercase}
+.orn{display:flex;align-items:center;gap:12px;color:var(--gold);justify-content:center;margin:14px 0}
+.orn:before,.orn:after{content:"";height:1px;background:var(--line);flex:1}
+.orn span{font-size:11px;letter-spacing:.3em}
+h1{font-family:'Noto Serif KR','Gowun Batang',var(--serif);font-weight:700;font-size:21px;line-height:1.5;text-align:center;margin:6px 0 4px;word-break:keep-all}
+h2{font-family:'Noto Serif KR','Gowun Batang',var(--serif);font-weight:700;font-size:22px;text-align:center;margin:6px 0 10px}
+.desc{font-family:'Gowun Batang','Noto Serif KR',serif;font-weight:400;font-size:13.5px;color:var(--sub);line-height:1.95;word-break:keep-all}
+.desc p{margin:0 0 12px}
+.divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px 0 26px}
+.divider:before,.divider:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider:after{background:linear-gradient(270deg,transparent,var(--gold))}
+.divider b{width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+
+/* invitation details */
+.invite{margin:20px 0 4px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,#fff,var(--ivory));overflow:hidden}
+.inv-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:15px 18px}
+.inv-row + .inv-row{border-top:1px dashed var(--line)}
+.inv-k{font-family:var(--serif);font-size:11.5px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;white-space:nowrap}
+.inv-k b{font-family:'Noto Serif KR','Gowun Batang',var(--serif);font-weight:700;letter-spacing:.05em;font-size:13px;color:var(--ink);margin-right:6px;text-transform:none}
+.inv-v{font-family:'Noto Serif KR','Gowun Batang',var(--serif);font-weight:700;font-size:18px;color:var(--blue-deep);text-align:right;word-break:keep-all}
+.inv-v.hl{background:var(--blue-soft);padding:2px 10px;border-radius:8px}
+.fee-note{font-family:'Gowun Batang','Noto Serif KR',serif;font-size:12.5px;color:var(--sub);line-height:1.8;margin:2px 0 0;word-break:keep-all}
+
+/* questions */
+.q{margin-bottom:28px}
+.q label.t,.q .t{display:flex;gap:8px;font-weight:600;font-size:15px;line-height:1.5;margin-bottom:10px;word-break:keep-all}
+.q .t:before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--blue);margin-top:9px}
+.req{color:var(--red);font-weight:700;margin-left:2px}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;font-size:15px;padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--ivory);color:var(--ink);outline:none;transition:.2s}
+input::placeholder,textarea::placeholder{color:#b5b2a8}
+input:focus,textarea:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(49,130,246,.12)}
+textarea{min-height:100px;resize:vertical}
+.err{display:none;color:var(--red);font-size:12.5px;margin-top:6px}
+.q.invalid .err{display:block}
+.q.invalid input{border-color:var(--red)}
+
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:1fr 1fr}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .box{display:flex;align-items:center;gap:10px;padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--ivory);cursor:pointer;font-size:14.5px;line-height:1.45;transition:.18s;word-break:keep-all}
+.opt .box .em{font-size:20px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.12))}
+.opt .box .ck{margin-left:auto;flex:0 0 20px;height:20px;border-radius:50%;border:1.5px solid #cfcbc0;display:grid;place-items:center;font-size:12px;color:transparent;transition:.18s}
+.opt .box:active{transform:scale(.985)}
+.opt input:checked + .box{border-color:var(--blue);background:var(--blue-soft);color:var(--blue-deep);font-weight:600;box-shadow:0 0 0 3px rgba(49,130,246,.10)}
+.opt input:checked + .box .ck{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt input:focus-visible + .box{outline:2px solid var(--blue);outline-offset:2px}
+.opts.two .box{justify-content:center;text-align:center;padding:16px 10px}
+.opts.two .box .ck{display:none}
+.etcwrap{display:none;margin-top:10px}
+.etcwrap.show{display:block;animation:fade .3s}
+
+.notice{background:var(--blue-soft);border:1.5px solid #c9defc;border-radius:var(--r);padding:16px 16px 4px;margin-bottom:28px}
+.notice .badge{display:inline-flex;align-items:center;gap:4px;background:var(--blue);color:#fff;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;margin-bottom:8px}
+.notice .t{color:#14407f;font-size:14px;font-weight:600;line-height:1.65}
+.notice .t:before{display:none}
+.notice .opts{margin-bottom:12px}
+.notice .opt .box{background:#fff}
+
+/* buttons */
+.actions{display:flex;gap:10px;margin-top:8px;padding-bottom:6px}
+.btn{flex:1;font:inherit;font-weight:700;font-size:16px;padding:16px;border-radius:var(--r);border:0;cursor:pointer;transition:.18s;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.primary{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(49,130,246,.28)}
+.btn.primary:hover{background:var(--blue-deep)}
+.btn.primary:active{transform:scale(.98)}
+.btn.ghost{background:#eef0f3;color:#4e5968;flex:0 0 32%}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.spin{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:rot .7s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+/* done */
+.done{text-align:center;padding-top:10px}
+.done .big{font-size:64px;filter:drop-shadow(0 6px 6px rgba(0,0,0,.14))}
+.guide{background:var(--blue-soft);border-radius:var(--r);padding:18px;text-align:left;font-size:14px;color:#1c3f75;line-height:1.8;margin:22px 0;word-break:keep-all}
+.guide p{margin:0 0 8px}.guide p:last-child{margin:0}
+.guide b{color:var(--blue-deep)}
+.kakao{background:#FEE500;color:#191919;box-shadow:0 6px 16px rgba(254,229,0,.4)}
+.kakao:hover{background:#f5dc00}
+.savewarn{font-size:12px;color:#a8741a;background:#fff7e6;border-radius:10px;padding:8px 12px;margin-top:14px;display:none}
+
+/* footer */
+footer{padding:16px 24px 26px;text-align:center;font-family:var(--serif);font-size:11px;letter-spacing:.2em;color:#aaa69b}
+footer button{background:none;border:0;font:inherit;letter-spacing:.15em;color:#c4c0b4;cursor:pointer;margin-top:6px;padding:6px 10px}
+footer button:hover{color:var(--sub)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(25,25,25,.5);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;backdrop-filter:blur(3px)}
+.modal.show{display:flex;animation:fade .25s}
+.sheet{background:#fff;border-radius:20px;padding:26px 22px;width:100%;max-width:340px;text-align:center}
+.sheet h3{margin:0 0 6px;font-size:18px}
+.sheet p{margin:0 0 16px;color:var(--sub);font-size:13px}
+.pw{letter-spacing:.5em;text-align:center;font-size:20px!important;font-family:var(--serif)}
+.sheet .err{display:block;visibility:hidden;text-align:center;margin:8px 0 12px}
+.sheet .err.on{visibility:visible}
+.admin{align-items:flex-start;overflow:auto}
+.admin .sheet{max-width:1000px;text-align:left;margin:20px auto}
+.stat{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.chip{background:var(--blue-soft);color:var(--blue-deep);font-weight:700;border-radius:999px;padding:6px 14px;font-size:13.5px}
+.stat .btn{flex:none;padding:10px 16px;font-size:14px}
+.stat .grow{flex:1}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px;max-height:60vh}
+table{border-collapse:collapse;font-size:12.5px;min-width:100%;white-space:nowrap}
+th{background:#1f2d4a;color:#fff;position:sticky;top:0;padding:9px 12px;text-align:left;font-weight:600}
+td{padding:8px 12px;border-top:1px solid #eee;max-width:260px;overflow:hidden;text-overflow:ellipsis}
+tr:nth-child(even) td{background:#fafafa}
+.msg{font-size:12.5px;color:var(--sub);margin:8px 0}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="progwrap" id="progwrap">
+    <div class="pnum" id="pnum">1 / 3</div>
+    <div class="progress"><i id="bar"></i></div>
+  </div>
+  <div class="frame"><div class="inner">
+    <form id="form" autocomplete="off" novalidate>
+
+      <!-- PAGE 1 -->
+      <section class="page active" data-page="1">
+        <div class="eyebrow">Reunion Invitation</div>
+        <div class="orn"><span>✦</span></div>
+        <h1>[2027] 2015년도 목일중학교 졸업생 대상 동창회 RSVP</h1>
+        <div class="invite">
+          <div class="inv-row"><span class="inv-k"><b>장소</b>Venue</span><span class="inv-v">추후 안내 예정</span></div>
+          <div class="inv-row"><span class="inv-k"><b>일정</b>Date</span><span class="inv-v hl">2027년 1월 30일 (토)</span></div>
+          <div class="inv-row"><span class="inv-k"><b>신청 기한</b>Deadline</span><span class="inv-v hl">~12/20 (일)</span></div>
+        </div>
+        <div class="divider"><b></b></div>
+        <div class="desc">
+          <p>안녕하세요, 2015년도 목일중학교 졸업생 동창 여러분!</p>
+          <p>졸업 후 각자의 자리에서 치열하고 바쁜 삶을 살아가느라 벌써 12년이라는 시간이 흘렀습니다.</p>
+          <p>어느덧 20대 후반의 문턱을 지나며, 모두가 멋진 학생으로, 직장인으로, 또 어엿한 어른으로 성장해 있을 것이라 믿어 의심치 않습니다.</p>
+          <p>오랜만에 교복을 입던 그 시절로 돌아가 반가운 얼굴도 마주하고, 그동안 못다 한 이야기와 추억을 나누는 자리를 마련하고자 합니다. 바쁘시겠지만 잠시 시간을 내어 함께해 주신다면 더없이 뜻깊은 시간이 될 것입니다.</p>
+          <p>원활한 인원 파악과 장소 예약을 위해 아래 설문 작성을 부탁드립니다!</p>
+          <p class="fee-note">* 회비는 참석 인원을 확정한 후, 대관비 등 행사 운영에 소요되는 비용을 감안하여 책정할 예정이며, 정해지는 대로 별도로 안내드리겠습니다.</p>
+        </div>
+        <div class="divider"><b></b></div>
+
+        <div class="q" id="q-name">
+          <label class="t" for="name">성함<span class="req">*</span></label>
+          <input type="text" id="name" name="name" placeholder="성함을 입력해 주세요" maxlength="30">
+          <div class="err">성함을 입력해 주세요.</div>
+        </div>
+        <div class="q">
+          <div class="t">당신은 1999년생 혹은 2015년도 졸업생이신가요?</div>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="isGrad" value="예"><span class="box"><span class="em">🙆</span>예</span></label>
+            <label class="opt"><input type="radio" name="isGrad" value="아니오"><span class="box"><span class="em">🙅</span>아니오</span></label>
+          </div>
+        </div>
+        <div class="q">
+          <div class="t">2027년도 목일중학교 동창회에 참석할 의향이 있으신가요?</div>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="attend" value="예"><span class="box"><span class="em">🎉</span>예</span></label>
+            <label class="opt"><input type="radio" name="attend" value="아니오"><span class="box"><span class="em">🥲</span>아니오</span></label>
+          </div>
+        </div>
+        <div class="q">
+          <label class="t" for="classNo">당신은 중학교 3학년 때 몇 반이셨나요? (예시: 17반)</label>
+          <input type="text" id="classNo" name="classNo" placeholder="예) 17반" maxlength="20">
+        </div>
+        <div class="q">
+          <label class="t" for="phone">연락 가능한 휴대폰 번호를 적어주세요 (010-XXXX-XXXX)</label>
+          <input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="010-0000-0000" maxlength="13">
+        </div>
+        <div class="q">
+          <label class="t" for="payer">회비 입금 시 확인을 위한 입금자 명을 알려주세요</label>
+          <input type="text" id="payer" name="payer" placeholder="입금자명" maxlength="30">
+        </div>
+        <div class="actions"><button type="button" class="btn primary" data-next>다음</button></div>
+      </section>
+
+      <!-- PAGE 2 -->
+      <section class="page" data-page="2">
+        <div class="eyebrow">Section 02</div>
+        <div class="orn"><span>✦</span></div>
+        <h2>당신은 누구입니까?</h2>
+        <div class="desc" style="text-align:center">
+          <p>12년 만에 다시 마주한 여러분!<br>꾸준히 인연을 이어온 분들도 계시겠지만, 오랜만의 재회라 반가움만큼이나 조금 쑥스럽고 어색한 마음도 드실 것 같습니다.<br>모두가 편안하게 어울릴 수 있는 자리 배치와 더 즐거운 시간을 위해, 참석자 여러분에 대해 조금 더 알아가고자 합니다. 가벼운 마음으로 편하게 답해주세요!</p>
+        </div>
+        <div class="divider"><b></b></div>
+
+        <div class="q">
+          <label class="t" for="companions">동반 인원이 있나요? (자리 선별 시 참고할 예정입니다)</label>
+          <input type="text" id="companions" name="companions" placeholder="예) 없음 / 1명 (배우자)" maxlength="60">
+        </div>
+        <div class="q">
+          <label class="t" for="region">현재 주로 활동하시는 지역(거주지 또는 직장)은 어디신가요?</label>
+          <input type="text" id="region" name="region" placeholder="예) 서울 강남구" maxlength="60">
+        </div>
+        <div class="q">
+          <div class="t">취미가 어떻게 되시나요? <span style="color:var(--sub);font-weight:400;font-size:12.5px">(복수 선택 가능)</span></div>
+          <div class="opts">
+            <label class="opt"><input type="checkbox" name="hobbies" value="스포츠 (헬스/러닝/수영/골프 등)"><span class="box"><span class="em">🏃</span>스포츠 (헬스/러닝/수영/골프 등)<span class="ck">✓</span></span></label>
+            <label class="opt"><input type="checkbox" name="hobbies" value="영화 시청"><span class="box"><span class="em">🎬</span>영화 시청<span class="ck">✓</span></span></label>
+            <label class="opt"><input type="checkbox" name="hobbies" value="독서"><span class="box"><span class="em">📚</span>독서<span class="ck">✓</span></span></label>
+            <label class="opt"><input type="checkbox" name="hobbies" value="음악 감상"><span class="box"><span class="em">🎧</span>음악 감상<span class="ck">✓</span></span></label>
+            <label class="opt"><input type="checkbox" name="hobbies" value="기타" id="hobbyEtcChk"><span class="box"><span class="em">✨</span>기타 (직접 입력)<span class="ck">✓</span></span></label>
+          </div>
+          <div class="etcwrap" id="hobbyEtcWrap"><input type="text" id="hobbyEtc" name="hobbyEtc" placeholder="취미를 직접 입력해 주세요" maxlength="60"></div>
+        </div>
+        <div class="q">
+          <div class="t">오랜만에 만나는 자리, 어떤 분위기를 더 선호하시나요?</div>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="mood" value="왁자지껄 텐션 높게 다 같이 어울리는 분위기!"><span class="box"><span class="em">🔥</span>왁자지껄 텐션 높게 다 같이 어울리는 분위기!<span class="ck">✓</span></span></label>
+            <label class="opt"><input type="radio" name="mood" value="오랜만에 만난 친구들과 도란도란 근황 토크하는 분위기!"><span class="box"><span class="em">☕</span>오랜만에 만난 친구들과 도란도란 근황 토크하는 분위기!<span class="ck">✓</span></span></label>
+          </div>
+        </div>
+        <div class="q">
+          <div class="t">착석을 희망하지 않는 친구가 있으신가요?</div>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="noSeatFriend" value="네"><span class="box"><span class="em">🙋</span>네</span></label>
+            <label class="opt"><input type="radio" name="noSeatFriend" value="아니오"><span class="box"><span class="em">🙅</span>아니오</span></label>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn ghost" data-prev>이전</button>
+          <button type="button" class="btn primary" data-next>다음</button>
+        </div>
+      </section>
+
+      <!-- PAGE 3 -->
+      <section class="page" data-page="3">
+        <div class="eyebrow">Section 03</div>
+        <div class="orn"><span>✦</span></div>
+        <h2>추억의 목일중학교!</h2>
+        <div class="desc" style="text-align:center">
+          <p>12년이라는 시간이 흘렀지만, 중학교 시절의 기억은 여전히 생생하기 나름입니다. 문득 떠오르는 그 시절의 풍경 속, 여러분은 누가, 또 어떤 순간이 가장 그리우신가요? 오랜만에 만나는 친구들과 나누고 싶은 이야기나 그리운 얼굴들을 편하게 들려주세요.</p>
+        </div>
+        <div class="divider"><b></b></div>
+
+        <div class="q">
+          <label class="t" for="missedFriend">보고 싶었던 친구가 있다면 이름을 적어주세요!</label>
+          <input type="text" id="missedFriend" name="missedFriend" placeholder="이름을 적어주세요" maxlength="100">
+        </div>
+        <div class="q">
+          <label class="t" for="memory">공유하고 싶은 목일중학교의 추억이 있다면 알려주세요!</label>
+          <textarea id="memory" name="memory" placeholder="자유롭게 적어주세요" maxlength="1000"></textarea>
+        </div>
+        <div class="q">
+          <label class="t" for="bgm">동창회 당일 함께 듣고 싶은 '2012~2014년 추억의 BGM'이 있다면 신청해 주세요!</label>
+          <input type="text" id="bgm" name="bgm" placeholder="예) 가수 - 곡명" maxlength="150">
+        </div>
+        <div class="q">
+          <label class="t" for="eventIdea">동창회에서 꼭 해보고 싶은 이벤트나 총무진에게 바라는 점이 있다면 자유롭게 적어주세요.</label>
+          <textarea id="eventIdea" name="eventIdea" placeholder="자유롭게 적어주세요" maxlength="1000"></textarea>
+        </div>
+        <div class="notice">
+          <span class="badge">📢 중요</span>
+          <div class="t">동창회의 원활한 인원 파악과 주요 공지 전달을 위해 카카오톡 오픈채팅방을 운영하고 있습니다. 오픈채팅방 참여가 어려우신 경우 개별적으로 연락드릴 예정이나, 단체 공지보다 안내가 다소 늦어질 수 있는 점 너그러이 양해 부탁드립니다. 오픈채팅방 참여를 원하시나요?</div>
+          <div class="opts two" style="margin-top:12px">
+            <label class="opt"><input type="radio" name="openchat" value="네"><span class="box"><span class="em">💬</span>네</span></label>
+            <label class="opt"><input type="radio" name="openchat" value="아니오"><span class="box"><span class="em">🙅</span>아니오</span></label>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn ghost" data-prev>이전</button>
+          <button type="submit" class="btn primary" id="submitBtn">최종 제출하기</button>
+        </div>
+      </section>
+
+      <!-- PAGE 4 -->
+      <section class="page" data-page="4">
+        <div class="done">
+          <div class="big">💌</div>
+          <div class="orn"><span>✦</span></div>
+          <h2>제출이 완료되었습니다</h2>
+          <div class="desc" style="text-align:center"><p>소중한 시간 내어 응답해 주셔서 진심으로 감사드립니다.<br>2027년, 반가운 얼굴로 만나 뵙겠습니다.</p></div>
+          <div class="guide">
+            <p>참여를 원하시는 분들은 아래 링크를 통해 <b>"실명"</b>으로 입장해 주시면 감사하겠습니다.</p>
+            <p>오픈채팅방 참여가 어려우신 경우 개별적으로 연락드릴 예정이나, 단체 공지보다 안내가 다소 늦어질 수 있는 점 너그러이 양해 부탁드립니다.</p>
+          </div>
+          <div class="actions">
+            <a class="btn kakao" href="https://open.kakao.com/o/gkKXQ7Zi" target="_blank" rel="noopener">💬 카카오톡 오픈채팅방 입장하기</a>
+          </div>
+          <div class="savewarn" id="savewarn"></div>
+        </div>
+      </section>
+    </form>
+  </div>
+  <footer>
+    <div>MOKIL MIDDLE SCHOOL · CLASS OF 2015</div>
+    <button type="button" id="adminBtn">[Admin]</button>
+  </footer>
+  </div>
+</div>
+
+<!-- Admin login modal -->
+<div class="modal" id="pwModal">
+  <div class="sheet">
+    <h3>관리자 인증</h3>
+    <p>6자리 비밀번호를 입력해 주세요.</p>
+    <input type="password" class="pw" id="pwInput" inputmode="numeric" maxlength="6" placeholder="••••••">
+    <div class="err" id="pwErr">비밀번호가 올바르지 않습니다.</div>
+    <div class="actions" style="margin:0">
+      <button type="button" class="btn ghost" id="pwCancel">취소</button>
+      <button type="button" class="btn primary" id="pwOk">확인</button>
+    </div>
+  </div>
+</div>
+
+<!-- Admin dashboard -->
+<div class="modal admin" id="adminModal">
+  <div class="sheet">
+    <h3>RSVP 관리자 대시보드</h3>
+    <div class="stat">
+      <span class="chip" id="totalChip">총 응답자 0명</span>
+      <span class="grow"></span>
+      <button type="button" class="btn ghost" id="refreshBtn">새로고침</button>
+      <button type="button" class="btn primary" id="csvBtn">엑셀(CSV) 다운로드</button>
+      <button type="button" class="btn ghost" id="closeAdmin">닫기</button>
+    </div>
+    <div class="msg" id="adminMsg"></div>
+    <div class="tablewrap"><table id="tbl"></table></div>
+  </div>
+</div>
+
+<script>
+/* ============ 설정 ============ */
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyAr0CGShbmNgmI0qkaXyQVlZwE6cwFtc1uMZDbC3sOlD8XXYEAjjJ85acd9xffcdWD/exec";
+const ADMIN_PASSWORD = "792800";
+const LS_KEY = "mokil_rsvp_backup_v1";
+const CSV_NAME = "2027_목일중학교_동창회_RSVP_명단.csv";
+
+/* 시트 헤더 (Code.gs의 HEADERS와 동일해야 함) */
+const FIELDS = [
+  ["name","성함"],["isGrad","1999년생/2015년 졸업생 여부"],["attend","2027 동창회 참석 의향"],
+  ["classNo","중3 반"],["phone","휴대폰 번호"],["payer","입금자명"],
+  ["companions","동반 인원"],["region","주 활동 지역"],["hobbies","취미"],["hobbyEtc","취미(기타)"],
+  ["mood","선호 분위기"],["noSeatFriend","비착석 희망 친구 유무"],
+  ["missedFriend","보고 싶은 친구"],["memory","목일중 추억"],["bgm","신청 BGM"],
+  ["eventIdea","이벤트/바라는 점"],["openchat","오픈채팅방 참여 희망"]
+];
+const HEAD_ALL = ["제출일시", ...FIELDS.map(f=>f[1]), "제출ID"];
+const hasUrl = () => /^https:\/\/script\.google\.com\//.test(GOOGLE_SCRIPT_URL);
+
+/* ============ 유틸 ============ */
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+let cur = 1;
+
+function show(n){
+  cur = n;
+  $$(".page").forEach(p => p.classList.toggle("active", +p.dataset.page === n));
+  const step = Math.min(n,3);
+  $("#bar").style.width = (n===4 ? 100 : step/3*100) + "%";
+  $("#pnum").textContent = n===4 ? "COMPLETE" : step + " / 3";
+  $("#progwrap").style.display = "block";
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function validate1(){
+  const v = $("#name").value.trim();
+  $("#q-name").classList.toggle("invalid", !v);
+  if(!v) $("#name").focus();
+  return !!v;
+}
+$$("[data-next]").forEach(b => b.onclick = () => {
+  if(cur===1 && !validate1()) return;
+  show(cur+1);
+});
+$$("[data-prev]").forEach(b => b.onclick = () => show(cur-1));
+$("#name").addEventListener("input", () => $("#q-name").classList.remove("invalid"));
+
+/* 전화번호 자동 하이픈 */
+$("#phone").addEventListener("input", e => {
+  let d = e.target.value.replace(/\D/g,"").slice(0,11), o = d;
+  if(d.length>7) o = d.slice(0,3)+"-"+d.slice(3,7)+"-"+d.slice(7);
+  else if(d.length>3) o = d.slice(0,3)+"-"+d.slice(3);
+  e.target.value = o;
+});
+
+/* 취미 '기타' */
+$("#hobbyEtcChk").addEventListener("change", e => {
+  $("#hobbyEtcWrap").classList.toggle("show", e.target.checked);
+  if(e.target.checked) $("#hobbyEtc").focus(); else $("#hobbyEtc").value="";
+});
+
+/* Enter 키로 제출/이동 방지 */
+$("#form").addEventListener("keydown", e => {
+  if(e.key==="Enter" && e.target.tagName!=="TEXTAREA"){ e.preventDefault(); }
+});
+
+/* ============ 데이터 수집 / 저장 ============ */
+function collect(){
+  const fd = new FormData($("#form"));
+  const o = {};
+  FIELDS.forEach(([k,label]) => {
+    o[label] = k==="hobbies" ? fd.getAll("hobbies").join(", ") : (fd.get(k)||"").toString().trim();
+  });
+  o["제출일시"] = new Date().toLocaleString("ko-KR",{timeZone:"Asia/Seoul",hour12:false});
+  o["제출ID"] = Date.now().toString(36) + Math.random().toString(36).slice(2,7);
+  return o;
+}
+function readLocal(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"[]"); }catch(e){ return []; } }
+function saveLocal(rec){
+  try{ const a = readLocal(); a.push(rec); localStorage.setItem(LS_KEY, JSON.stringify(a)); return true; }
+  catch(e){ return false; }
+}
+
+$("#form").addEventListener("submit", async e => {
+  e.preventDefault();
+  if(!validate1()){ show(1); return; }
+  const btn = $("#submitBtn");
+  const rec = collect();
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spin"></span>제출 중...';
+  const localOk = saveLocal(rec);          // 항상 로컬 백업
+  let remoteOk = false, remoteErr = "";
+  if(hasUrl()){
+    try{
+      // text/plain + no-cors : Apps Script 웹앱에 CORS 사전요청 없이 전송
+      await fetch(GOOGLE_SCRIPT_URL, {
+        method:"POST", mode:"no-cors",
+        headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body: JSON.stringify(rec)
+      });
+      remoteOk = true;
+    }catch(err){ remoteErr = "네트워크 오류"; }
+  }
+  btn.disabled = false; btn.textContent = "최종 제출하기";
+  const w = $("#savewarn");
+  if(hasUrl() && !remoteOk){
+    w.style.display="block";
+    w.textContent = "구글 시트 전송에 실패해 이 기기에 임시 저장되었습니다. 네트워크 확인 후 다시 제출해 주세요.";
+  }
+  if(!hasUrl() && !localOk){
+    w.style.display="block"; w.textContent = "저장에 실패했습니다. 잠시 후 다시 시도해 주세요.";
+  }
+  show(4);
+});
+
+/* ============ 관리자 ============ */
+const openModal = id => $(id).classList.add("show");
+const closeModal = id => $(id).classList.remove("show");
+
+$("#adminBtn").onclick = () => { $("#pwInput").value=""; $("#pwErr").classList.remove("on"); openModal("#pwModal"); setTimeout(()=>$("#pwInput").focus(),50); };
+$("#pwCancel").onclick = () => closeModal("#pwModal");
+$("#pwInput").addEventListener("keydown", e => { if(e.key==="Enter") checkPw(); });
+$("#pwInput").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g,""); $("#pwErr").classList.remove("on"); });
+$("#pwOk").onclick = checkPw;
+function checkPw(){
+  if($("#pwInput").value === ADMIN_PASSWORD){
+    sessionStorage.setItem("mokil_admin_pw", ADMIN_PASSWORD);
+    closeModal("#pwModal"); openModal("#adminModal"); loadAdmin();
+  } else { $("#pwErr").classList.add("on"); $("#pwInput").select(); }
+}
+$("#closeAdmin").onclick = () => closeModal("#adminModal");
+$("#refreshBtn").onclick = loadAdmin;
+
+let rows = [];
+async function loadAdmin(){
+  const msg = $("#adminMsg");
+  let remote = [], note = "";
+  const local = readLocal();
+  if(hasUrl()){
+    msg.textContent = "구글 스프레드시트에서 불러오는 중...";
+    try{
+      const r = await fetch(GOOGLE_SCRIPT_URL + "?pw=" + encodeURIComponent(sessionStorage.getItem("mokil_admin_pw")||"") + "&t=" + Date.now());
+      const j = await r.json();
+      if(j.ok) { remote = j.rows || []; note = "구글 스프레드시트 실시간 데이터"; }
+      else note = "시트 조회 실패: " + (j.error||"알 수 없는 오류");
+    }catch(err){ note = "시트 조회 실패(네트워크/배포 설정 확인) — 로컬 백업만 표시"; }
+  } else note = "GOOGLE_SCRIPT_URL 미설정 — 이 기기의 로컬 백업만 표시";
+  const ids = new Set(remote.map(r => String(r["제출ID"]||"")));
+  const localOnly = local.filter(r => !ids.has(String(r["제출ID"])));
+  rows = [...remote, ...localOnly];
+  if(localOnly.length && hasUrl()) note += ` · 이 기기에만 있는 응답 ${localOnly.length}건 포함`;
+  msg.textContent = note;
+  $("#totalChip").textContent = `총 응답자 ${rows.length}명`;
+  renderTable();
+}
+function renderTable(){
+  const t = $("#tbl"); t.innerHTML = "";
+  const hr = document.createElement("tr");
+  ["#", ...HEAD_ALL.slice(0,-1)].forEach(h => { const th = document.createElement("th"); th.textContent = h; hr.appendChild(th); });
+  t.appendChild(hr);
+  rows.forEach((r,i) => {
+    const tr = document.createElement("tr");
+    const td0 = document.createElement("td"); td0.textContent = i+1; tr.appendChild(td0);
+    HEAD_ALL.slice(0,-1).forEach(h => { const td = document.createElement("td"); td.textContent = r[h] ?? ""; td.title = r[h] ?? ""; tr.appendChild(td); });
+    t.appendChild(tr);
+  });
+  if(!rows.length){ const tr=document.createElement("tr"); const td=document.createElement("td"); td.colSpan=HEAD_ALL.length; td.textContent="응답이 없습니다."; tr.appendChild(td); t.appendChild(tr); }
+}
+$("#csvBtn").onclick = () => {
+  const esc = v => {
+    let s = String(v ?? "");
+    if(/^[=+\-@]/.test(s)) s = "'" + s;   // 수식 주입 방지
+    return '"' + s.replace(/"/g,'""') + '"';
+  };
+  const lines = [HEAD_ALL.map(esc).join(",")];
+  rows.forEach(r => lines.push(HEAD_ALL.map(h => esc(r[h])).join(",")));
+  const blob = new Blob(["\uFEFF" + lines.join("\r\n")], {type:"text/csv;charset=utf-8;"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = CSV_NAME;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 1000);
+};
+
+show(1);
+</script>
+</body>
+</html>
